@@ -1,0 +1,6 @@
+{
+  "name": "Gabinete Luciano — Simulador Arquitetônico 3D",
+  "description": "Simulador arquitetônico 3D fotorrealista em 360º com giroscópio, alteração de texturas e iluminação em tempo real, comandos de voz via Gemini AI, suporte offline e exportação em PDF.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
